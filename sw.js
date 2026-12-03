@@ -1,4 +1,4 @@
-const CACHE_NAME = "agenda-famille-v12";
+const CACHE_NAME = "agenda-famille-v13";
 const ASSETS = [
   "./",
   "./index.html",
